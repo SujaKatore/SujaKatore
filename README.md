@@ -1,62 +1,136 @@
-<img height="300" width="1200" src="https://www.thinktank.de/wp-content/uploads/2022/12/Tests-in-Softwareentwicklung.webp">
- ---
+<!-- Profile Image Centered -->
+<!--<p align="center">
+  <img src="https://raw.githubusercontent.com/sagar-bankar/SujaKatore/main/Sagarjvhbsfdv.jpg" width="180" style="border-radius: 12px;" alt="Sagar Bankar">
+</p>   -->
 
-# 💻 **Hi, I'm [SUJATA KATORE]** 👋  
+<h1 align="center">💻 Hi, I'm Sujata Katore 👋</h1> 
 
-🚀 **Software Test Engineer** | 🔍 Passionate about Quality Assurance | 🛠️ **Manual & Automation Testing**  
+<p align="center">
+  🚀 <strong>Software Test Engineer</strong> &nbsp; | &nbsp; 🔍 Passionate about Quality Assurance &nbsp; | &nbsp; 🛠️ Manual + Automation Testing  
+</p>
 
-![GitHub Banner](https://source.unsplash.com/1600x400/?technology,coding)  
+<p align="center"><em>
+"Testing is not about finding bugs — it's about building trust in technology."
+</em></p>
+
+---
 <img align="right" alt="coding" width="400" src="https://camo.githubusercontent.com/5046cb083418fd1922b7f5990e594c3bb06f5d87e5516cd8839ae0aa48b3aec4/68747470733a2f2f696d616765732e73717561726573706163652d63646e2e636f6d2f636f6e74656e742f76312f3537363966633430316236333162616231616464623261622f313534313538303631313632342d5445363451474b524a4738535741495553374e532f6b6531375a77644742546f6464493870446d34386b506f73776c7a6a53564d4d2d53784f703743563539425a772d7a505067646e346a557756634a45315a7657515578776b6d794578676c4e714770304976544a5a616d574c49327a76595748384b332d735f3479737a63703272795449304871544f6161556f68724938504936465879386339505774426c7141566c555335697a7064634958445a71445976707252715a32395077306f2f636f64696e672d667265616b2e676966">
 
-## 🏆 **About Me**  
+---
 
-💡 **Experienced in:**  
-✔ **Manual & Automation Testing**  
-✔ **Selenium | Java | TestNG**  
-✔ **Jenkins | Git | GitHub | SQL | Jira**  
-✔ **API Testing   
+## 🔧 Most Used Tools & Tech
 
-📌 **I am passionate about** ensuring software reliability, writing efficient test scripts.  
-
-📫 **Reach Me At:**  
-<!--[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/your-profile)   !-->
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github)](https://github.com/sujatakatore)  
-[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](gmailto:suja.katore@gmail.com)  
+![Java](https://img.shields.io/badge/-Java-007396?style=flat&logo=java)
+![Selenium](https://img.shields.io/badge/-Selenium-43B02A?style=flat&logo=selenium)
+![TestNG](https://img.shields.io/badge/-TestNG-f2a900?style=flat)
+![Maven](https://img.shields.io/badge/-Maven-C71A36?style=flat&logo=apache-maven)
+![Cucumber](https://img.shields.io/badge/-Cucumber-23D96C?style=flat&logo=cucumber)
+![JIRA](https://img.shields.io/badge/-JIRA-0052CC?style=flat&logo=jira)
+![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat&logo=mysql)
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git)
 
 ---
 
-## 🛠 **Tech Stack**  
+## 🏆 About Me
+<img src="https://komarev.com/ghpvc/?username=SujaKatore&label=Profile%20views&color=0e75b6&style=flat" alt="Sagar-bankar profile views" />
 
-🔹 **Programming:** Java, SQL  
-🔹 **Automation Tools:** Selenium, TestNG, Postman  
-🔹 **CI/CD:** Jenkins, GitHub Actions  
-🔹 **Bug Tracking:** Jira  
-🔹 **Version Control:** Git, GitHub  
+💡 *Experienced in:*  
+✔️ Manual & Automation Testing  
+✔️ Playwright | TypeScript | JavaScript (Web UI, API, DB in one suite)  
+✔️ Selenium | Java | TestNG  
+✔️ Jenkins | GitHub Actions | Git | GitHub | SQL | Jira  
+✔️ API Testing using Playwright request & Rest Assured  
+✔️ Page Object Model, typed fixtures, JSON schema validation (AJV)  
+✔️ Reporting: Playwright HTML, JUnit, Allure, custom dashboard  
+✔️ AI-assisted test generation (GitHub Copilot, Playwright MCP)  
+✔️ Docker for containerised test runs
 
-![Tech Stack](https://skillicons.dev/icons?i=java,selenium,git,github,postman)  
+📌 Passionate about building reliable software through clean automation, robust test strategies, and modern CI/CD practices.
+<!--
+📫 *Reach Me At:*  
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github)](https://github.com/sagar-bankar)  
+[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:sagar.bankar590@gmail.com)  
+-->
+---
+
+## 🛠️ Tech Skills  
+
+🔹 *Programming:* Java, SQL, TypeScript / JavaScript 
+🔹 *Automation:* Playwright (TypeScript), Selenium, TestNG, Rest Assured
+🔹 *CI/CD:* Jenkins, GitHub Actions  
+🔹 *Bug Tracking:* Jira  
+🔹 *Version Control:* Git, GitHub  
+🔹 *Frameworks:* POM, TDD, BDD, Hybrid
+
+![Tech Stack](https://skillicons.dev/icons?i=java,selenium,typescript,javascript,git,github,jenkins,mysql,docker,postman)
 
 ---
 
-## 📂 **GitHub Stats**  
+## 🤖 AI-Assisted Engineering
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=your-username&theme=tokyonight)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=your-username&layout=compact&theme=tokyonight)  
+Coding agents are an accelerator, not a replacement — every suggestion is reviewed against
+requirements, project patterns and real test results, and I own the final code.
 
----
+| Tool | How I use it |
+|---|---|
+| *GitHub Copilot* | Inline completions, chat-driven refactoring, test scaffolding |
+| *Playwright MCP* | Live browser and API inspection so locators and endpoints are verified, never guessed |
+| *Claude Code · Codex · Command Code* | Agentic multi-file work: Page Objects, route + schema + spec triples, DB specs |
+| *OpenRouter* | Single gateway for model access across those agents |
+| *Caveman* | Terse agent output to cut token cost; code, paths and errors stay verbatim |
 
-## 📝 **Latest Projects**  
-
-🔹 **[Project 1 - Automated Web Testing](https://github.com/SujaKatore/ParaBank/tree/master)**  
-📌 Selenium-based test automation framework for web applications.  
-
-🔹 **[Project 2 - API Testing with Postman](https://github.com/your-username/project2)**  
-📌 Automated API testing suite using Postman and Newman.  
-
-<!--🔹 **[Project 3 - CI/CD Pipeline](https://github.com/your-username/project3)**  
-📌 End-to-end CI/CD setup using Jenkins and GitHub Actions.  
-!-->
----
-
-💡 **Let’s connect and build something amazing!** 🚀  
+*In-repo evidence:* [playwright_mcp_context.md](https://github.com/sagar-bankar/PLAYWRIGHT_OPENCART_AI_V1/blob/master/playwright_mcp_context.md)
+— the shared context file every agent works from: mandatory analysis before creating files,
+dependency order, reuse rules, locator priority, and an explicit no-hallucination clause for
+locators, endpoints, schemas and test data.
 
 ---
+
+## 📈 Projects That Speak for Me
+### 1.✅ Project 1 - Automated Web Testing
+🔗 [GitHub Repository](https://github.com/SujaKatore/ParaBank.git)
+
+> A clean hybrid framework using Selenium, Java, TestNG, and Maven. Includes *Extent Reports, **auto screenshots, and **Jenkins CI/CD*.
+
+---
+### 2.✅ Project 2 -playwright-e2e-tests 
+🔗 [GitHub Repository](https://github.com/SujaKatore/playwright-e2e-tests.git)  
+
+> A clean hybrid framework using *Playwright + TypeScript, covering **Web UI, REST API and MySQL* in one layered codebase. Includes *Page Object Model with typed fixtures, **JSON schema validation (AJV), **Playwright HTML, JUnit, Allure and a custom dashboard report, plus **Jenkins CI/CD* with post-build email notifications.
+
+---
+### 3.✅ Project 3 -ParaBank_Automation_Hybrid-Automation-Framework 
+🔗 [GitHub Repository](https://github.com/SujaKatore/ParaBank.git)
+
+> A clean hybrid framework using Selenium, Java, TestNG, and Maven. Includes *Extent Reports, **auto screenshots, and **Jenkins CI/CD*.
+
+---
+<!--
+## My GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=SujaKatore&show_icons=true&theme=graywhite" alt="GitHub Stats" />
+</p>
+
+--- -->
+### ✍️ Software Tester Quote
+
+![QA Quote](https://raw.githubusercontent.com/SujaKatore/SujaKatore/main/quotes/quote.svg)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=SujaKatore&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=SujaKatore&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=SujaKatore&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+---
+[![](https://komarev.com/ghpvc/?username=SujaKatore&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+---
+<!-- Snake Game Contribution Graph -->
+<div align="center">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+</div>
+---
+
+<!-- ### 💡 Let’s connect and build something amazing! 🚀 -->
+<h2 align="center">⭐ If you find something useful here, consider giving it a star!</h2>
